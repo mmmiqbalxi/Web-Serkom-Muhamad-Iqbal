@@ -1,0 +1,48 @@
+* {
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+    ::-webkit-scrollbar {
+        display: none;
+    }
+}
+
+#berita {
+    scroll-margin-top: 60px;
+}
+
+.card-img-top-fixed {
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.berita-detail {
+    max-width: 650px;
+    margin: 0 auto;
+    border-radius: 12px;
+}
+
+.berita-detail-img {
+    width: 300px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+#carouselGaleri .carousel-item img {
+    height: 400px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.footer-link {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+    color: #ffeb3b;
+}
+
